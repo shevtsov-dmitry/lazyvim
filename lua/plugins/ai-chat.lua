@@ -1,3 +1,7 @@
+if true then
+  return {}
+end
+
 MODEL = "deepseek-r1:8b"
 
 return {
